@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>問卷記錄歷史</title>
+  <link rel="stylesheet" href="history.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>問卷記錄歷史</h1>
+      <div class="header-actions">
+        <button id="exportBtn" class="btn btn-export">導出 JSON</button>
+        <button id="clearBtn" class="btn btn-danger">清除所有數據</button>
+      </div>
+    </header>
+    
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="sessions">填寫記錄</button>
+      <button class="tab-btn" data-tab="stats">問題統計</button>
+    </div>
+    
+    <div class="tab-content" id="sessionsTab">
+      <div class="section-header">
+        <h2>所有填寫記錄</h2>
+        <span id="sessionCount" class="count-badge">0 筆</span>
+      </div>
+      
+      <div id="sessionsList">
+        <p class="no-data">暫無記錄</p>
+      </div>
+    </div>
+    
+    <div class="tab-content hidden" id="statsTab">
+      <div class="section-header">
+        <h2>問題統計分析</h2>
+        <span id="questionCount" class="count-badge">0 個問題</span>
+      </div>
+      
+      <div id="statsList">
+        <p class="no-data">暫無統計數據</p>
+      </div>
+    </div>
+  </div>
+  
+  <script src="history.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>問卷記錄器</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>問卷智能輔助系統</h1>
+    
+    <div class="status-section">
+      <div class="status-indicator">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">未記錄</span>
+      </div>
+    </div>
+    
+    <div class="button-section">
+      <button id="toggleBtn" class="btn btn-primary">開始記錄</button>
+    </div>
+    
+    <div class="info-section">
+      <p class="info-text">點擊「開始記錄」後，在網頁上填寫問卷，系統會自動記錄您的操作。</p>
+    </div>
+    
+    <div class="recent-section">
+      <h3>最近記錄</h3>
+      <div id="recentList">
+        <p class="no-data">暫無記錄</p>
+      </div>
+    </div>
+    
+    <div class="footer-section">
+      <button id="viewHistoryBtn" class="btn btn-secondary">查看完整歷史</button>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
